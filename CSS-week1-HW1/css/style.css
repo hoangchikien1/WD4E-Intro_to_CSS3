@@ -7,6 +7,12 @@ header{
 }
 nav{
   background-color: gray;
+  display: inline-block;
+  width: 80%;
+  
+}
+nav img{
+  width: 10%;
 }
 main{
   background-color: gray;
@@ -26,4 +32,18 @@ h1{
 }
 p{
   line-height: 20px;
+}
+ul{
+  display: flex;
+  width: 80%;
+  list-style-type: none;
+  justify-content: space-around;
+}
+.grid{
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-around;
+}
+.grid img{
+  width: 100%;
 }
